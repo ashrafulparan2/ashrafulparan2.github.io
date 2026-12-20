@@ -143,6 +143,24 @@
     show(document.getElementById("tab-" + want) ? want : tabs[0].getAttribute("data-tab"));
   });
   document.addEventListener("DOMContentLoaded", function () {
+    var chips = document.querySelectorAll(".tchip");
+    var terms = document.querySelectorAll(".term[data-term]");
+    if (!chips.length || !terms.length) return;
+
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener("click", function () {
+        var sel = this.getAttribute("data-term");
+        for (var j = 0; j < chips.length; j++) {
+          chips[j].classList.toggle("is-active", chips[j] === this);
+        }
+        for (var k = 0; k < terms.length; k++) {
+          var match = sel === "all" || terms[k].getAttribute("data-term") === sel;
+          terms[k].classList.toggle("is-hidden", !match);
+        }
+      });
+    }
+  });
+  document.addEventListener("DOMContentLoaded", function () {
     var btn = document.getElementById("miscToggle");
     if (!btn) return;
     var rows = document.querySelectorAll("details.mrow");

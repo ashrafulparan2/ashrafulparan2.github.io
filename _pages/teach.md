@@ -8,192 +8,348 @@ redirect_from:
 ---
 {% include base_path %}
 <div class="ttabs">
-  <button class="ttab ttab--courses is-active" type="button" data-tab="courses"><i
+  <button class="ttab ttab--courses is-active" type="button" data-tab="courses"><i class="fas fa-chalkboard-teacher"></i> Courses</button>
   <button class="ttab ttab--mentorship" type="button" data-tab="mentorship"><i class="fas fa-user-graduate"></i> Mentorship</button>
   <button class="ttab ttab--leadership" type="button" data-tab="leadership"><i class="fas fa-hands-helping"></i> Leadership &amp; Service</button>
 </div>
 
 <div class="tpanel" id="tab-courses">
 
-<p class="sec-intro">Currently serving as a <b>Lecturer</b> in the Department of Computer Science &amp; Engineering at United International University (UIU). Previously served as a Lecturer at Southeast University.</p>
+<p class="sec-intro">Currently serving as a <b>Lecturer</b> in the Department of Computer Science &amp; Engineering at United International University (UIU) (faculty initial: <b>AIP</b>). Previously served as a Lecturer at Southeast University (SEU).</p>
 
-<div class="courses">
+<div class="tstats" aria-label="Teaching summary">
+  <div class="tstat"><span class="tstat__val">4</span><span class="tstat__lab">Terms</span></div>
+  <div class="tstat"><span class="tstat__val">8</span><span class="tstat__lab">Courses</span></div>
+  <div class="tstat"><span class="tstat__val">18</span><span class="tstat__lab">Sections</span></div>
+  <div class="tstat"><span class="tstat__val">2</span><span class="tstat__lab">Universities</span></div>
+</div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">AIP 263</span><span class="course__role">Fall 2026</span></div>
-    <div class="course__body">
-      <div class="course__title">Courses Offered by AIP</div>
-      <div class="course__meta">BSc in CSE &middot; Trimester</div>
+<div class="tfilter" role="tablist" aria-label="Filter by trimester">
+  <span class="tfilter__label">Trimester</span>
+  <button class="tchip is-active" type="button" data-term="all">All</button>
+  <button class="tchip" type="button" data-term="fall-2026">Fall 2026</button>
+  <button class="tchip" type="button" data-term="summer-2026">Summer 2026</button>
+  <button class="tchip" type="button" data-term="spring-2026">Spring 2026</button>
+  <button class="tchip" type="button" data-term="fall-2025">Fall 2025</button>
+</div>
+
+<div class="terms">
+
+  <!-- Fall 2026 — UIU -->
+  <section class="term" data-term="fall-2026">
+    <div class="term__head">
+      <div class="term__title-group">
+        <h2 class="term__title">Fall 2026 <span class="term__code">263</span></h2>
+        <div class="term__inst">United International University &middot; B.Sc. in CSE</div>
+      </div>
+      <div class="term__summary">4 courses &middot; 6 sections</div>
     </div>
-  </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 3422</span><span class="course__role">Section K</span></div>
-    <div class="course__body">
-      <div class="course__title">Software Engineering Laboratory</div>
-      <div class="course__meta">Tue 02:00 PM to 04:30 PM &middot; Room 422</div>
-    </div>
-  </div>
+    <div class="courses">
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1112</span><span class="course__role">Section C</span></div>
-    <div class="course__body">
-      <div class="course__title">Structured Programming Language Laboratory</div>
-      <div class="course__meta">Sat 02:00 PM to 04:30 PM &middot; Room 627</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1112</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Structured Programming Language Laboratory</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec C</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 627</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section D</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sat-Tue 12:31 PM to 01:50 PM &middot; Room 306</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1115</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Object Oriented Programming</div>
+            <span class="course__count">3 sections</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec D</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat&ndash;Tue &middot; 12:31 PM &ndash; 01:50 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 306</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec F</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun&ndash;Wed &middot; 11:11 AM &ndash; 12:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 307</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec H</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun&ndash;Wed &middot; 01:51 PM &ndash; 03:10 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 306</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section F</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sun-Wed 11:11 AM to 12:30 PM &middot; Room 307</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 3422</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Software Engineering Laboratory</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec K</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Tue &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 422</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section H</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sun-Wed 01:51 PM to 03:10 PM &middot; Room 306</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 3715</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Data Communication</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec A</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat&ndash;Tue &middot; 09:51 AM &ndash; 11:10 AM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 402</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 3715</span><span class="course__role">Section A</span></div>
-    <div class="course__body">
-      <div class="course__title">Data Communication</div>
-      <div class="course__meta">Sat-Tue 09:51 AM to 11:10 AM &middot; Room 402</div>
     </div>
-  </div>
+  </section>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">AIP 262</span><span class="course__role">Summer 2026</span></div>
-    <div class="course__body">
-      <div class="course__title">Courses Offered by AIP</div>
-      <div class="course__meta">BSc in CSE &middot; Trimester</div>
+  <!-- Summer 2026 — UIU -->
+  <section class="term" data-term="summer-2026">
+    <div class="term__head">
+      <div class="term__title-group">
+        <h2 class="term__title">Summer 2026 <span class="term__code">262</span></h2>
+        <div class="term__inst">United International University &middot; B.Sc. in CSE</div>
+      </div>
+      <div class="term__summary">3 courses &middot; 6 sections</div>
     </div>
-  </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section C</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sat-Tue 11:11 AM to 12:30 PM &middot; Room 307</div>
-    </div>
-  </div>
+    <div class="courses">
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section G</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sun-Wed 11:11 AM to 12:30 PM &middot; Room 307</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1115</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Object Oriented Programming</div>
+            <span class="course__count">3 sections</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec C</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat&ndash;Tue &middot; 11:11 AM &ndash; 12:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 307</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec G</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun&ndash;Wed &middot; 11:11 AM &ndash; 12:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 307</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec H</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun&ndash;Wed &middot; 08:30 AM &ndash; 09:50 AM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 306</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section H</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sun-Wed 08:30 AM to 09:50 AM &middot; Room 306</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1116</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Object Oriented Programming Laboratory</div>
+            <span class="course__count">2 sections</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec D</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 826</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec F</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Tue &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 826</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1116</span><span class="course__role">Section D</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming Laboratory</div>
-      <div class="course__meta">Sun 02:00 PM to 04:30 PM &middot; Room 826</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 3715</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Data Communication</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec A</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat&ndash;Tue &middot; 09:51 AM &ndash; 11:10 AM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 329</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1116</span><span class="course__role">Section F</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming Laboratory</div>
-      <div class="course__meta">Tue 02:00 PM to 04:30 PM &middot; Room 826</div>
     </div>
-  </div>
+  </section>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 3715</span><span class="course__role">Section A</span></div>
-    <div class="course__body">
-      <div class="course__title">Data Communication</div>
-      <div class="course__meta">Sat-Tue 09:51 AM to 11:10 AM &middot; Room 329</div>
+  <!-- Spring 2026 — UIU -->
+  <section class="term" data-term="spring-2026">
+    <div class="term__head">
+      <div class="term__title-group">
+        <h2 class="term__title">Spring 2026 <span class="term__code">261</span></h2>
+        <div class="term__inst">United International University &middot; B.Sc. in CSE</div>
+      </div>
+      <div class="term__summary">3 courses &middot; 4 sections</div>
     </div>
-  </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">AIP 261</span><span class="course__role">Spring 2026</span></div>
-    <div class="course__body">
-      <div class="course__title">Courses Offered by AIP</div>
-      <div class="course__meta">BSc in CSE &middot; Trimester</div>
-    </div>
-  </div>
+    <div class="courses">
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section C</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Sat-Tue 11:11 AM to 12:30 PM &middot; Room 305</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1115</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Object Oriented Programming</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec C</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sat&ndash;Tue &middot; 11:11 AM &ndash; 12:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 305</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1115</span><span class="course__role">Section E</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming</div>
-      <div class="course__meta">Dropped &middot; Fri-Fri 00:00 AM to 00:00 AM &middot; Room 306</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 1116</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Object Oriented Programming Laboratory</div>
+            <span class="course__count">2 sections</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec B</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Tue &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 422</span>
+            </div>
+            <div class="section">
+              <span class="section__badge">Sec F</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun &middot; 02:00 PM &ndash; 04:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 523</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1116</span><span class="course__role">Section B</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming Laboratory</div>
-      <div class="course__meta">Tue 02:00 PM to 04:30 PM &middot; Room 422</div>
-    </div>
-  </div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 2215</span>
+          <span class="course__type course__type--theory">Theory</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Data Structure and Algorithms I</div>
+            <span class="course__count">1 section</span>
+          </div>
+          <div class="sections">
+            <div class="section">
+              <span class="section__badge">Sec S</span>
+              <span class="section__time"><i class="fas fa-clock" aria-hidden="true"></i> Sun&ndash;Wed &middot; 11:11 AM &ndash; 12:30 PM</span>
+              <span class="section__room"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Room 305</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 1116</span><span class="course__role">Section F</span></div>
-    <div class="course__body">
-      <div class="course__title">Object Oriented Programming Laboratory</div>
-      <div class="course__meta">Sun 02:00 PM to 04:30 PM &middot; Room 523</div>
     </div>
-  </div>
+  </section>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 2215</span><span class="course__role">Section S</span></div>
-    <div class="course__body">
-      <div class="course__title">Data Structure and Algorithms I</div>
-      <div class="course__meta">Sun-Wed 11:11 AM to 12:30 PM &middot; Room 305</div>
+  <!-- Fall 2025 — SEU -->
+  <section class="term term--past" data-term="fall-2025">
+    <div class="term__head">
+      <div class="term__title-group">
+        <h2 class="term__title">Fall 2025</h2>
+        <div class="term__inst">Southeast University &middot; B.Sc. in CSE</div>
+      </div>
+      <div class="term__summary">2 courses</div>
     </div>
-  </div>
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 281</span><span class="course__role">Lecturer</span></div>
-    <div class="course__body">
-      <div class="course__title">Introduction to Progamming II Lab (Java)</div>
-      <div class="course__meta">Southeast University &middot; Fall 2025</div>
-    </div>
-  </div>
+    <div class="courses">
 
-  <div class="course">
-    <div class="course__key"><span class="course__code">CSE 282</span><span class="course__role">Lecturer</span></div>
-    <div class="course__body">
-      <div class="course__title">Introduction to Progamming II Lab (Java)</div>
-      <div class="course__meta">Southeast University &middot; Fall 2025</div>
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 281</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Introduction to Programming II Lab (Java)</div>
+            <span class="course__count">Lecturer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 282</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Introduction to Programming II Lab (Java)</div>
+            <span class="course__count">Lecturer</span>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </div>
+  </section>
 
 </div>
 </div>
