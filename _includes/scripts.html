@@ -161,6 +161,24 @@
     }
   });
   document.addEventListener("DOMContentLoaded", function () {
+    var chips = document.querySelectorAll(".proj-chip");
+    var cards = document.querySelectorAll(".proj-card[data-cat]");
+    if (!chips.length || !cards.length) return;
+
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener("click", function () {
+        var sel = this.getAttribute("data-cat");
+        for (var j = 0; j < chips.length; j++) {
+          chips[j].classList.toggle("is-active", chips[j] === this);
+        }
+        for (var k = 0; k < cards.length; k++) {
+          var match = sel === "all" || cards[k].getAttribute("data-cat") === sel;
+          cards[k].classList.toggle("is-hidden", !match);
+        }
+      });
+    }
+  });
+  document.addEventListener("DOMContentLoaded", function () {
     var btn = document.getElementById("miscToggle");
     if (!btn) return;
     var rows = document.querySelectorAll("details.mrow");
