@@ -19,8 +19,8 @@ redirect_from:
 
 <div class="tstats" aria-label="Teaching summary">
   <div class="tstat"><span class="tstat__val">4</span><span class="tstat__lab">Terms</span></div>
-  <div class="tstat"><span class="tstat__val">8</span><span class="tstat__lab">Courses</span></div>
-  <div class="tstat"><span class="tstat__val">18</span><span class="tstat__lab">Sections</span></div>
+  <div class="tstat"><span class="tstat__val">9</span><span class="tstat__lab">Courses</span></div>
+  <div class="tstat"><span class="tstat__val">24</span><span class="tstat__lab">Sections</span></div>
   <div class="tstat"><span class="tstat__val">2</span><span class="tstat__lab">Universities</span></div>
 </div>
 
@@ -317,7 +317,7 @@ redirect_from:
         <h2 class="term__title">Fall 2025</h2>
         <div class="term__inst">Southeast University &middot; B.Sc. in CSE</div>
       </div>
-      <div class="term__summary">2 courses</div>
+      <div class="term__summary">3 courses &middot; 8 sections</div>
     </div>
 
     <div class="courses">
@@ -325,12 +325,16 @@ redirect_from:
       <div class="course">
         <div class="course__key">
           <span class="course__code">CSE 281</span>
-          <span class="course__type course__type--lab">Lab</span>
+          <span class="course__type course__type--theory">Theory</span>
         </div>
         <div class="course__body">
           <div class="course__head">
-            <div class="course__title">Introduction to Programming II Lab (Java)</div>
-            <span class="course__count">Lecturer</span>
+            <div class="course__title">Introduction to Programming II (Java)</div>
+            <span class="course__count">2 sections</span>
+          </div>
+          <div class="section-pills">
+            <span class="section__badge">Sec A</span>
+            <span class="section__badge">Sec B</span>
           </div>
         </div>
       </div>
@@ -343,7 +347,30 @@ redirect_from:
         <div class="course__body">
           <div class="course__head">
             <div class="course__title">Introduction to Programming II Lab (Java)</div>
-            <span class="course__count">Lecturer</span>
+            <span class="course__count">3 sections</span>
+          </div>
+          <div class="section-pills">
+            <span class="section__badge">Sec A</span>
+            <span class="section__badge">Sec B</span>
+            <span class="section__badge">Sec C</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course__key">
+          <span class="course__code">CSE 362</span>
+          <span class="course__type course__type--lab">Lab</span>
+        </div>
+        <div class="course__body">
+          <div class="course__head">
+            <div class="course__title">Operating Systems Lab</div>
+            <span class="course__count">3 sections</span>
+          </div>
+          <div class="section-pills">
+            <span class="section__badge">Sec A</span>
+            <span class="section__badge">Sec B</span>
+            <span class="section__badge">Sec C</span>
           </div>
         </div>
       </div>

@@ -306,6 +306,16 @@
   }
 }
 
+.section-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.55em;
+  padding-top: 0.45em;
+  border-top: 1px solid mix(#fff, $light-gray, 72%);
+  font-size: 0.8em;
+}
+
 .section__badge {
   display: inline-block;
   padding: 2px 8px;
